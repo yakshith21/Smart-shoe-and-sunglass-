@@ -1,2 +1,6 @@
-# Smart-shoe-and-sunglass-
-This Arduino-based project introduces a smart shoe 👟 designed to assist blind or visually impaired individuals 👩‍🦯🧑‍🦯 in detecting obstacles 🚧 in their path. The core idea is to use an ultrasonic sensor 📡 to sense objects in front of the user and alert them using a buzzer 🔊, 🚫 and improve independent mobility 🛤️.
+guide:- smart shoes and sunglass for blind people
+ mainly this project helps for blind peoples, while they walk they get many obstacles it may cause acciedent so i developed a shoes and sunglass for blind peoples 
+*shoe is to find ground level obstacles
+*sunglass is to find head level obstacles
+
+ 
